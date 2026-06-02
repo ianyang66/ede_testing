@@ -1,6 +1,6 @@
 # HADE: A Hybrid Analysis Approach for Detecting Excessive Data Exposure Vulnerabilities in Web Applications
 
-This project implements a key-based matching approach designed to detect Excessive Data Exposure (EDE) in web applications. EDE occurs when backend APIs return more data than the frontend actually requires, potentially leading to privacy and security risks. Unlike traditional DOM-based or dynamic analysis methods, our approach uses key-based matching to directly examine frontend JavaScript/HTML code and API responses at the source level. This enables accurate identification of which response fields are truly used by the application.
+The paper has been submitted to IEEE Transactions on Software Engineering. This project implements a key-based matching approach designed to detect Excessive Data Exposure (EDE) in web applications. EDE occurs when backend APIs return more data than the frontend actually requires, potentially leading to privacy and security risks. Unlike traditional DOM-based or dynamic analysis methods, our approach uses key-based matching to directly examine frontend JavaScript/HTML code and API responses at the source level. This enables accurate identification of which response fields are truly used by the application.
 
 ## Usage
 
@@ -34,3 +34,7 @@ TEST aliyun
 - For the results of the slicing(dynamic) + key matching, refer to the flagged file: `result_dynamic/{TARGET}_flagged.html`, for example: `result_dynamic/aliyun_flagged.html`
 
 - The flagged file contains the response data from the target API, Non-EDE data fields is marked in black, while EDE data fields is highlighted in red.
+
+### Citation
+```
+```
